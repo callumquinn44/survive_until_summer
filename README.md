@@ -1,5 +1,9 @@
 # Survive Until Summer
 
+Demo Video:
+
+https://github.com/user-attachments/assets/de495cf6-bef4-4adb-8ecf-b87e093968ff
+
 ## Description
 A university student budgeting game where you try to make it through the school year without going broke. You start with a bank balance and are given a monthly allowance, and have to budget your money around rent, food, and random inconveniences. Every month you choose how much money to spend on "fun" so you don't burn out and succumb to the stresses and anxieties of university.
 
