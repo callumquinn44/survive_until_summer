@@ -17,7 +17,7 @@ The game will give you a suggestion each month on how much fun money you can spe
 - Balance that updates after every month
 - Happiness value that updates every month based on your fun budget
 - Table showing the random inconveniences you face each month
-- The suggestion uses binary search to simulate every amount of fun money 
+- The suggestion uses binary search and 500 simulations each guess
 
 ## Steps to Run
 1. In google colab run the line pip install --upgrade gradio in its own cell
@@ -27,7 +27,7 @@ The game will give you a suggestion each month on how much fun money you can spe
 I got a lot better at using Gradio and got a lot more comfortable with sliders, buttons and tables. I also learned the different ways that you can implement a binary search into your code, I was able to use it to simulate the fun budget and give suggestions.
 
 ## Opportunities
-I could add a way to make money monthly aside from a monthly allowance such as a job as a tutor. I could also make the user have to make decisions when the random inconveniences pop up to make it more engaging. I could also add a quality of life value that increases and decreases from changes in the monthly fun budget.
+I could add a way to make money monthly aside from a monthly allowance such as a job as a tutor. I could also make the user have to make decisions when the random inconveniences pop up to make it more engaging. I could also add different difficulty levels that increase or decrease how often surprise expenses come up and how costly they are.
 
 ## Wins
 I am proud that I was able to create a simulation that tells you how much fun money you should spend and updates each month. I also like that I was able to create my own random expenses including breaking your phone and having to get it fixed which actually happened to me recently.
